@@ -3,3 +3,5 @@ allowBuilds:
 onlyBuiltDependencies:
   - esbuild
   - '@tailwindcss/oxide'
+overrides:
+  typescript: npm:typescript-native-bridge@6.0.3-bridge.23.tsgo.7.0.2
