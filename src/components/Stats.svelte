@@ -7,20 +7,11 @@
 	>
 		{'<GithubStats />'}
 	</h2>
-	<div class="flex w-full flex-col gap-4 sm:gap-6 lg:flex-row">
-		<div class="flex w-full justify-center rounded-xl bg-background p-2 sm:p-4">
-			<img
-				class="w-full max-w-md lg:w-full lg:max-w-none"
-				src="https://deor-github-stats.vercel.app/api?username=rockyroed&theme=gruvbox&show_icons=true&hide_border=true&count_private=true"
-				alt="rockyroed's GitHub Stats"
-			/>
-		</div>
-		<div class="flex w-full justify-center rounded-xl bg-background p-2 sm:p-4">
-			<img
-				class="w-full max-w-md lg:w-full lg:max-w-none"
-				src="https://deor-github-stats.vercel.app/api/top-langs/?username=rockyroed&theme=gruvbox&show_icons=true&hide_border=true&layout=compact&hide=html,nix,shell,glsl,scss,qml,php"
-				alt="rockyroed's Most Used Languages"
-			/>
-		</div>
+	<div class="flex w-1/2 flex-col gap-4 sm:gap-6 lg:flex-row">
+		<img
+			class="w-full max-w-md lg:w-full lg:max-w-none"
+			src="https://github-stats-extended.vercel.app/api?username=rockyroed&rank_icon=github&hide_title=true&show_icons=true&theme=gruvbox&hide_border=true"
+			alt="rockyroed's GitHub Stats"
+		/>
 	</div>
 </div>
